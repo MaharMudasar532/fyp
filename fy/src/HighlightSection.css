@@ -1,0 +1,35 @@
+.highlight-section {
+    background-color: #fff;
+  }
+  
+  .highlight-kicker {
+    font-family: 'Courier New', Courier, monospace; /* Monospace vibe for Wired kickers */
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #333;
+  }
+  
+  .highlight-title {
+    font-family: Georgia, 'Times New Roman', Times, serif; /* Serif for headlines */
+    font-size: 1.1rem;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #000;
+  }
+  
+  .highlight-image {
+    width: 80px;
+    height: 80px;
+    flex-shrink: 0;
+    background-color: #ccc;
+    object-fit: cover;
+  }
+  
+  /* Add vertical dividers between columns except the last one */
+  @media (min-width: 992px) {
+    .col-lg-3:not(:last-child) {
+      border-right: 1px solid #ddd;
+    }
+  }

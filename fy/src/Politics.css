@@ -1,0 +1,1484 @@
+/* base layout inherited from security.css but prefixed for politics */
+.politics-main {
+  background-color: #f5f5f5;
+  min-height: calc(100vh - 200px);
+  padding: 40px 0;
+  text-align: center;
+}
+
+.politics-title {
+  font-size: 3rem;
+  font-weight: 900;
+  letter-spacing: -1px;
+  color: #000;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.politics-description {
+  font-size: 1.1rem;
+  color: #666;
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+.section-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  color: #000;
+  border-bottom: 3px solid #000;
+  padding-bottom: 15px;
+  display: inline-block;
+}
+
+/* featured styles */
+.politics-featured .main-story img,
+.politics-featured .side-story img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+.politics-featured .story-category {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #000;
+  margin-bottom: 5px;
+}
+
+.politics-featured .story-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  line-height: 1.2;
+}
+
+.politics-featured .side-story .story-title {
+  font-size: 1.2rem;
+}
+
+/* partitioning
+   reuse same section-header and separator rules from security.css when imported globally */
+
+@media (max-width: 991px) {
+  .politics-featured .story-title {
+    font-size: 1.5rem;
+  }
+  .politics-featured .side-story .story-title {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .politics-title {
+    font-size: 2rem;
+  }
+
+  .section-title {
+    font-size: 1.4rem;
+  }
+}
+
+/* separators between major sections */
+.politics-main section {
+  border-top: 1px solid #ddd;
+  padding-top: 3rem;
+  margin-top: 3rem;
+}
+
+/* no border on first section */
+.politics-main > .politics-featured {
+  border-top: none;
+  padding-top: 0;
+  margin-top: 0;
+}
+
+/* Section header styling with divider line */
+.section-header-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.section-header-box {
+  background-color: #000;
+  color: #fff;
+  padding: 8px 16px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  display: inline-block;
+}
+
+.section-divider {
+  flex: 1;
+  height: 1px;
+  background-color: #000;
+}
+
+.policy-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  transition: all 0.3s ease;
+}
+
+.policy-card:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.policy-image-wrapper {
+  overflow: hidden;
+  height: 200px;
+}
+
+.policy-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.policy-content {
+  padding: 20px;
+  text-align: left;
+}
+
+.policy-title {
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+  margin-bottom: 10px;
+  color: #000;
+}
+
+.policy-excerpt {
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.policy-author {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #000;
+}
+
+/* Disinfo cards */
+.disinfo-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  transition: all 0.3s ease;
+}
+
+.disinfo-card:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.disinfo-image-wrapper {
+  overflow: hidden;
+  height: 200px;
+}
+
+.disinfo-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.disinfo-content {
+  padding: 20px;
+  text-align: left;
+}
+
+.disinfo-title {
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+  margin-bottom: 10px;
+  color: #000;
+}
+
+.disinfo-excerpt {
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.disinfo-author {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #000;
+}
+
+/* Extremism cards */
+.extremism-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  transition: all 0.3s ease;
+}
+
+.extremism-card:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.extremism-image-wrapper {
+  overflow: hidden;
+  height: 200px;
+}
+
+.extremism-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.extremism-content {
+  padding: 20px;
+  text-align: left;
+}
+
+.extremism-title {
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+  margin-bottom: 10px;
+  color: #000;
+}
+
+.extremism-excerpt {
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.extremism-author {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #000;
+}
+
+/* Section heading with black background box */
+.section-header-box {
+  background-color: #000;
+  color: #fff;
+  padding: 8px 16px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  display: inline-block;
+}
+
+/* Global Elections cards */
+.elections-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  transition: all 0.3s ease;
+}
+
+.elections-card:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.elections-image-wrapper {
+  overflow: hidden;
+  height: 200px;
+}
+
+.elections-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.elections-content {
+  padding: 20px;
+  text-align: left;
+}
+
+.elections-title {
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+  margin-bottom: 10px;
+  color: #000;
+}
+
+.elections-excerpt {
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.elections-author {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #000;
+}
+
+/* Politics News cards */
+.news-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  transition: all 0.3s ease;
+}
+
+.news-card:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.news-image-wrapper {
+  overflow: hidden;
+  height: 200px;
+}
+
+.news-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.news-content {
+  padding: 20px;
+  text-align: left;
+}
+
+.news-title {
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+  margin-bottom: 10px;
+  color: #000;
+}
+
+.news-excerpt {
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.news-author {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #000;
+}
+
+/* Latest section - list style layout */
+.latest-articles {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.latest-article {
+  padding: 30px 0;
+  display: block;
+}
+
+.latest-article-wrapper {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.latest-image-wrapper {
+  flex: 0 0 30%;
+  overflow: hidden;
+  min-height: 250px;
+}
+
+.latest-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.latest-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 12px;
+}
+
+.latest-category {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #0066cc;
+}
+
+.latest-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #000;
+  margin: 0;
+}
+
+.latest-author {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #000;
+  margin-top: 10px;
+}
+
+.latest-divider {
+  width: 100%;
+  height: 1px;
+  background-color: #ddd;
+  margin-top: 30px;
+}
+
+@media (max-width: 768px) {
+  .latest-article-wrapper {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .latest-image-wrapper {
+    flex: 0 0 100%;
+    min-height: 200px;
+  }
+
+  .latest-title {
+    font-size: 1.1rem;
+  }
+}
+
+/* Featured articles section - list style layout */
+.featured-articles {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.featured-article {
+  padding: 30px 0;
+  display: block;
+}
+
+.featured-article-wrapper {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.featured-image-wrapper {
+  flex: 0 0 30%;
+  overflow: hidden;
+  min-height: 250px;
+}
+
+.featured-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.featured-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 12px;
+}
+
+.featured-category {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #0066cc;
+}
+
+.featured-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #000;
+  margin: 0;
+}
+
+.featured-author {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #000;
+  margin-top: 10px;
+}
+
+.featured-divider {
+  width: 100%;
+  height: 1px;
+  background-color: #ddd;
+  margin-top: 30px;
+}
+
+@media (max-width: 768px) {
+  .featured-article-wrapper {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .featured-image-wrapper {
+    flex: 0 0 100%;
+    min-height: 200px;
+  }
+
+  .featured-title {
+    font-size: 1.1rem;
+  }
+}
+
+/* Must read section - list style layout */
+.must-read-articles {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.must-read-article {
+  padding: 30px 0;
+  display: block;
+}
+
+.must-read-article-wrapper {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.must-read-image-wrapper {
+  flex: 0 0 30%;
+  overflow: hidden;
+  min-height: 250px;
+}
+
+.must-read-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.must-read-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 12px;
+}
+
+.must-read-category {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #0066cc;
+}
+
+.must-read-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #000;
+  margin: 0;
+}
+
+.must-read-author {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #000;
+  margin-top: 10px;
+}
+
+.must-read-divider {
+  width: 100%;
+  height: 1px;
+  background-color: #ddd;
+  margin-top: 30px;
+}
+
+@media (max-width: 768px) {
+  .must-read-article-wrapper {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .must-read-image-wrapper {
+    flex: 0 0 100%;
+    min-height: 200px;
+  }
+
+  .must-read-title {
+    font-size: 1.1rem;
+  }
+}
+
+/* Homeland & Immigration section - list style layout */
+.homeland-articles {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.homeland-article {
+  padding: 30px 0;
+  display: block;
+}
+
+.homeland-article-wrapper {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.homeland-image-wrapper {
+  flex: 0 0 30%;
+  min-height: 250px;
+  overflow: hidden;
+}
+
+.homeland-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.homeland-content {
+  flex: 1 1 70%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.homeland-category {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #0066cc;
+}
+
+.homeland-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #000;
+  margin: 0;
+}
+
+.homeland-author {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #000;
+  margin-top: 10px;
+}
+
+.homeland-divider {
+  width: 100%;
+  height: 1px;
+  background-color: #ddd;
+  margin-top: 30px;
+}
+
+@media (max-width: 768px) {
+  .homeland-article-wrapper {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .homeland-image-wrapper {
+    flex: 0 0 100%;
+    min-height: 200px;
+  }
+
+  .homeland-title {
+    font-size: 1.1rem;
+  }
+}
+
+/* Investigations section - list style layout */
+.investigations-articles {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.investigations-article {
+  padding: 30px 0;
+  display: block;
+}
+
+.investigations-article-wrapper {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.investigations-image-wrapper {
+  flex: 0 0 30%;
+  min-height: 250px;
+  overflow: hidden;
+}
+
+.investigations-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.investigations-content {
+  flex: 1 1 70%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.investigations-category {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #0066cc;
+}
+
+.investigations-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #000;
+  margin: 0;
+}
+
+.investigations-author {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #000;
+  margin-top: 10px;
+}
+
+.investigations-divider {
+  width: 100%;
+  height: 1px;
+  background-color: #ddd;
+  margin-top: 30px;
+}
+
+@media (max-width: 768px) {
+  .investigations-article-wrapper {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .investigations-image-wrapper {
+    flex: 0 0 100%;
+    min-height: 200px;
+  }
+
+  .investigations-title {
+    font-size: 1.1rem;
+  }
+}
+
+/* Agency Accountability section - list style layout */
+.agency-articles {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.agency-article {
+  padding: 30px 0;
+  display: block;
+}
+
+.agency-article-wrapper {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.agency-image-wrapper {
+  flex: 0 0 30%;
+  min-height: 250px;
+  overflow: hidden;
+}
+
+.agency-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.agency-content {
+  flex: 1 1 70%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.agency-category {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #0066cc;
+}
+
+.agency-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #000;
+  margin: 0;
+}
+
+.agency-author {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #000;
+  margin-top: 10px;
+}
+
+.agency-divider {
+  width: 100%;
+  height: 1px;
+  background-color: #ddd;
+  margin-top: 30px;
+}
+
+@media (max-width: 768px) {
+  .agency-article-wrapper {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .agency-image-wrapper {
+    flex: 0 0 100%;
+    min-height: 200px;
+  }
+
+  .agency-title {
+    font-size: 1.1rem;
+  }
+}
+
+/* International Perspectives section - list style layout */
+.international-articles {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.international-article {
+  padding: 30px 0;
+  display: block;
+}
+
+.international-article-wrapper {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.international-image-wrapper {
+  flex: 0 0 30%;
+  min-height: 250px;
+  overflow: hidden;
+}
+
+.international-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.international-content {
+  flex: 1 1 70%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.international-category {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #0066cc;
+}
+
+.international-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #000;
+  margin: 0;
+}
+
+.international-author {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #000;
+  margin-top: 10px;
+}
+
+.international-divider {
+  width: 100%;
+  height: 1px;
+  background-color: #ddd;
+  margin-top: 30px;
+}
+
+@media (max-width: 768px) {
+  .international-article-wrapper {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .international-image-wrapper {
+    flex: 0 0 100%;
+    min-height: 200px;
+  }
+
+  .international-title {
+    font-size: 1.1rem;
+  }
+}
+
+/* Culture & Commentary section - list style layout */
+.culture-articles {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.culture-article {
+  padding: 30px 0;
+  display: block;
+}
+
+.culture-article-wrapper {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.culture-image-wrapper {
+  flex: 0 0 30%;
+  min-height: 250px;
+  overflow: hidden;
+}
+
+.culture-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.culture-content {
+  flex: 1 1 70%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.culture-category {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #0066cc;
+}
+
+.culture-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #000;
+  margin: 0;
+}
+
+.culture-author {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #000;
+  margin-top: 10px;
+}
+
+.culture-divider {
+  width: 100%;
+  height: 1px;
+  background-color: #ddd;
+  margin-top: 30px;
+}
+
+@media (max-width: 768px) {
+  .culture-article-wrapper {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .culture-image-wrapper {
+    flex: 0 0 100%;
+    min-height: 200px;
+  }
+
+  .culture-title {
+    font-size: 1.1rem;
+  }
+}
+
+/* Tech & Security section - list style layout */
+.tech-articles {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.tech-article {
+  padding: 30px 0;
+  display: block;
+}
+
+.tech-article-wrapper {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.tech-image-wrapper {
+  flex: 0 0 30%;
+  min-height: 250px;
+  overflow: hidden;
+}
+
+.tech-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.tech-content {
+  flex: 1 1 70%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tech-category {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #0066cc;
+}
+
+.tech-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #000;
+  margin: 0;
+}
+
+.tech-author {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #000;
+  margin-top: 10px;
+}
+
+.tech-divider {
+  width: 100%;
+  height: 1px;
+  background-color: #ddd;
+  margin-top: 30px;
+}
+
+@media (max-width: 768px) {
+  .tech-article-wrapper {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .tech-image-wrapper {
+    flex: 0 0 100%;
+    min-height: 200px;
+  }
+
+  .tech-title {
+    font-size: 1.1rem;
+  }
+}
+
+/* Corporate Responsibility section - list style layout */
+.corporate-articles {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.corporate-article {
+  padding: 30px 0;
+  display: block;
+}
+
+.corporate-article-wrapper {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.corporate-image-wrapper {
+  flex: 0 0 30%;
+  min-height: 250px;
+  overflow: hidden;
+}
+
+.corporate-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.corporate-content {
+  flex: 1 1 70%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.corporate-category {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #0066cc;
+}
+
+.corporate-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #000;
+  margin: 0;
+}
+
+.corporate-author {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #000;
+  margin-top: 10px;
+}
+
+.corporate-divider {
+  width: 100%;
+  height: 1px;
+  background-color: #ddd;
+  margin-top: 30px;
+}
+
+@media (max-width: 768px) {
+  .corporate-article-wrapper {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .corporate-image-wrapper {
+    flex: 0 0 100%;
+    min-height: 200px;
+  }
+
+  .corporate-title {
+    font-size: 1.1rem;
+  }
+}
+
+/* Legal & Justice section - list style layout */
+.legal-articles {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.legal-article {
+  padding: 30px 0;
+  display: block;
+}
+
+.legal-article-wrapper {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.legal-image-wrapper {
+  flex: 0 0 30%;
+  min-height: 250px;
+  overflow: hidden;
+}
+
+.legal-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.legal-content {
+  flex: 1 1 70%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.legal-category {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #0066cc;
+}
+
+.legal-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #000;
+  margin: 0;
+}
+
+.legal-author {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #000;
+  margin-top: 10px;
+}
+
+.legal-divider {
+  width: 100%;
+  height: 1px;
+  background-color: #ddd;
+  margin-top: 30px;
+}
+
+@media (max-width: 768px) {
+  .legal-article-wrapper {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .legal-image-wrapper {
+    flex: 0 0 100%;
+    min-height: 200px;
+  }
+
+  .legal-title {
+    font-size: 1.1rem;
+  }
+}
+
+/* Overlay styles for new section */
+.new-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.new-image-wrapper {
+  position: relative;
+}
+
+.new-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.new-content {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.6); /* Semi-transparent black overlay */
+  color: #fff;
+  padding: 1rem;
+  text-align: left;
+}
+
+.new-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.new-author {
+  font-size: 0.9rem;
+  font-style: italic;
+  margin-top: 0.5rem;
+}
+
+/* Updated styles for side-by-side layout with text below the image */
+.new-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.new-image-wrapper {
+  width: 100%;
+  overflow: hidden;
+}
+
+.new-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.new-content {
+  padding: 1rem;
+  background-color: #fff;
+  color: #000;
+  text-align: center;
+}
+
+.new-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin: 0.5rem 0;
+}
+
+.new-author {
+  font-size: 0.9rem;
+  font-style: italic;
+  margin-top: 0.5rem;
+}
+
+/* Styles for Arsonist in Chief section */
+.arsonist-section {
+  margin-top: 3rem;
+  padding-top: 3rem;
+  border-top: 1px solid #ddd;
+}
+
+.arsonist-card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.arsonist-image-wrapper {
+  flex-shrink: 0;
+  width: 150px;
+  height: 100px;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.arsonist-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.arsonist-content {
+  flex-grow: 1;
+}
+
+.arsonist-category {
+  font-size: 0.8rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #555;
+  margin-bottom: 0.5rem;
+}
+
+.arsonist-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin: 0;
+  color: #000;
+}
+
+.arsonist-author {
+  font-size: 0.9rem;
+  color: #777;
+  margin-top: 0.5rem;
+}

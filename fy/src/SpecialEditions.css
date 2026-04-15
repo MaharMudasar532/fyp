@@ -1,0 +1,155 @@
+.special-editions {
+  padding: 60px 20px;
+  background-color: #ffffff;
+}
+
+/* Section Header with Black Label and Horizontal Line */
+.section-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 40px;
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.header-label {
+  background-color: #000000;
+  color: #ffffff;
+  padding: 6px 12px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  white-space: nowrap;
+  margin-right: 20px;
+}
+
+.horizontal-line {
+  flex: 1;
+  height: 1px;
+  background-color: #e0e0e0;
+}
+
+/* Editions Grid */
+.editions-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.edition-card {
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.edition-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.edition-image {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.edition-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.edition-card:hover .edition-image img {
+  transform: scale(1.05);
+}
+
+.edition-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 15px 20px 10px;
+  color: #000000;
+  letter-spacing: -0.3px;
+}
+
+.edition-description {
+  font-size: 0.75rem;
+  line-height: 1.4;
+  color: #333333;
+  margin: 0 20px 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .editions-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+  }
+  
+  .edition-card:nth-child(4) {
+    grid-column: 1 / 4;
+    max-width: 400px;
+    justify-self: center;
+  }
+}
+
+@media (max-width: 900px) {
+  .editions-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  
+  .edition-card:nth-child(3),
+  .edition-card:nth-child(4) {
+    grid-column: 1 / 3;
+    max-width: 400px;
+    justify-self: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .special-editions {
+    padding: 40px 15px;
+  }
+  
+  .section-header {
+    margin-bottom: 30px;
+  }
+  
+  .header-label {
+    font-size: 0.7rem;
+    padding: 5px 10px;
+    margin-right: 15px;
+  }
+  
+  .editions-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .edition-card:nth-child(n) {
+    grid-column: 1;
+    max-width: 100%;
+    justify-self: stretch;
+  }
+  
+  .edition-image {
+    height: 180px;
+  }
+  
+  .edition-title {
+    font-size: 0.8rem;
+    margin: 12px 15px 8px;
+  }
+  
+  .edition-description {
+    font-size: 0.7rem;
+    margin: 0 15px 15px;
+  }
+}

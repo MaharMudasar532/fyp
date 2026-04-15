@@ -1,0 +1,45 @@
+.videos-section {
+    background-color: #fff;
+}
+
+.videos-label {
+    background-color: #000;
+    color: #fff;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 4px 8px;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+.videos-arrows {
+    font-family: monospace;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.video-thumb-wrapper {
+    cursor: pointer;
+}
+
+.video-thumb {
+    object-fit: cover;
+}
+
+.video-category {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #333;
+}
+
+.video-title {
+    font-family: Arial, sans-serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #000;
+}

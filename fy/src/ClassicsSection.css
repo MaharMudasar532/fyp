@@ -1,0 +1,54 @@
+.classics-section {
+    background-color: #fff;
+}
+
+.classics-label {
+    background-color: #000;
+    color: #fff;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 4px 8px;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    display: inline-block;
+}
+
+.classics-image-wrapper {
+    background-color: #333;
+    /* Placeholder */
+}
+
+.classics-kicker {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #333;
+}
+
+.classics-headline {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 3rem;
+    font-weight: 900;
+    line-height: 1.1;
+    color: #000;
+}
+
+.classics-author {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #d88e40;
+    /* Approximate amber color from screenshot */
+    letter-spacing: 0.5px;
+}
+
+.classics-blurb {
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #333;
+}
